@@ -29,10 +29,12 @@
 | MWeb Pro(不如直接app store买，这个更便宜) | ✅ |
 | AnyDroid | ✅ |
 | AIDente Pro|✅ |
-| Vibe Island | ✅
+| Vibe Island | ✅ |
 | Dockside | ✅ |
 | [Gety](gety.ai) | ✅ |
 | [zipic](https://zipic.app/cn/#home) |  ✅ |
-｜ Rocket Typist｜ ✅ ｜
-｜PDF Squeezer ｜✅ ｜
-｜ PopClip ｜✅ ｜
+|Rocket Typist|✅|
+|PDF Squeezer  |✅|
+| PopClip |✅ |
+| UPDF Editor  |✅|
+| aJoysoft PDF Password Remover  |✅|

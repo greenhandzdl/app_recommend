@@ -32,6 +32,7 @@
 | dynamicSpot | ✅ |
 | bleap（闪音跃动）           | ✅           |
 | appy weather | ✅           |
+| 1DM+  | ✅           |
 ---
 ### 游戏推荐
 | 游戏名称                  | 游戏购买状态 |
