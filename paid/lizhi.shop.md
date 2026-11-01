@@ -38,3 +38,9 @@
 | PopClip |✅ |
 | UPDF Editor  |✅|
 | aJoysoft PDF Password Remover  |✅|
+| Star Order   |✅|
+| Picview   |✅|
+| Wins   |✅|
+| PicHound  |✅|
+| DeskMat |✅|
+| 
