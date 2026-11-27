@@ -23,6 +23,7 @@
 | Cubase lte | ✅ |
 | FastZipPro | ✅ |
 | Scrivener | ❌ |
-|iA Writer | ❌ |
+| iA Writer | ❌ |
 | iA Presenter | ❌ |
 | AndroMeld | ✅ |
+| Rindraw | ✅ |
