@@ -6,3 +6,5 @@
 | [writeathon](https://www.writeathon.cn) | 已购买 | 
 | [极度公式](https://jidugs.wlhex.com/) | 已购买 |
 | Clip Studio Paint | 已购买 |
+| FluxDown | 已购买 |
+| [SEO utils](https://app.seoutils.app/) |  已购买 |
